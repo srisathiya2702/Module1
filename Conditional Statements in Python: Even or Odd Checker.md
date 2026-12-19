@@ -13,6 +13,11 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 
+<img width="418" height="187" alt="Screenshot 2026-12-19 201339" src="https://github.com/user-attachments/assets/c9dac6d1-996a-4f80-992b-d7c03872fb74" />
+
 ## Output
 
+<img width="275" height="150" alt="Screenshot 2026-12-19 201354" src="https://github.com/user-attachments/assets/2f1b4296-878b-402b-8c4c-6b0756621c84" />
+
 ## Result
+Thus, the Python program to check whether the given number is even or odd using if...else statements was executed successfully.
