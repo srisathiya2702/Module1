@@ -10,6 +10,11 @@ To write a Python program to read a string from the user and then print it.
 
 ## 🧾 Program
 
+<img width="413" height="75" alt="Screenshot 2026-12-19 202520" src="https://github.com/user-attachments/assets/a765d7e3-d90c-44cc-9e6f-4c2d7421e47a" />
+
 ## Output
 
+<img width="120" height="127" alt="Screenshot 2026-12-19 202526" src="https://github.com/user-attachments/assets/68c25d2f-8476-4a48-ade8-22d4bc58ff9d" />
+
 ## Result
+Thus, the Python program to read a string from the user and print it was executed successfully.
